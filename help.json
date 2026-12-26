@@ -1,0 +1,339 @@
+{
+ "groups": [
+  {
+   "key": "start",
+   "label": "快速开始",
+   "title": "怎么在群里用娅娅",
+   "description": "指令可以直接发到 QQ 群。想用自然语言提问时，先叫“娅娅”或在 QQ 中 @ 机器人。",
+   "item_count": 2,
+   "sections": [
+    {
+     "items": [
+      {
+       "title": "分类帮助图卡",
+       "command": "#帮助",
+       "description": "查看普通用户完整分类功能图卡；在线页保留相同分类。"
+      },
+      {
+       "title": "折叠文字帮助",
+       "command": "#帮助文字",
+       "description": "以合并转发发送可复制指令，不刷屏。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "chat",
+   "label": "聊天互动",
+   "title": "呼叫娅娅与群内互动",
+   "description": "群里说“娅娅”或用 QQ 的 @ 功能选中机器人。明确的业务命令可以直接发送。",
+   "item_count": 2,
+   "sections": [
+    {
+     "items": [
+      {
+       "title": "呼叫娅娅",
+       "command": "娅娅，今天有什么直播？\n娅娅，帮我看看今天能玩什么",
+       "description": "也可以在 QQ 里真正 @ 机器人。群内聊天和工具受本群开关控制。"
+      },
+      {
+       "title": "群内主动聊天",
+       "command": "普通群聊自然发言",
+       "description": "仅在主动聊天开关已开启时，娅娅才可能主动参与对话。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "nte",
+   "label": "NTE",
+   "title": "异环 NTE 查询与排行",
+   "description": "异环插件提供角色评分与战力排行。使用总排行命令可切换到插件的跨群范围。",
+   "item_count": 4,
+   "sections": [
+    {
+     "items": [
+      {
+       "title": "异环帮助",
+       "command": "#nte帮助",
+       "description": "帮助、登录、查询与排行由独立 NTE 上游处理。"
+      },
+      {
+       "title": "登录与查询",
+       "command": "#nte登录 / #nte查询 / #nte刷新面板",
+       "description": "绑定塔吉多账号后查询异环角色、面板和进度。"
+      },
+      {
+       "title": "当前群排行",
+       "command": "#nte薄荷排行 / #nte最强排行",
+       "description": "查看当前群的角色评分排行和各角色最强排行。"
+      },
+      {
+       "title": "机器人总排行",
+       "command": "#nte薄荷总排行 / #nte最强总排行",
+       "description": "查看异环插件的跨群排行，收录范围以插件为准。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "wuwa",
+   "label": "鸣潮",
+   "title": "鸣潮登录、查询与排行",
+   "description": "发送 #ww帮助 或 #wwhelp，查看账号登录、角色面板、抽卡与排行指令。",
+   "item_count": 4,
+   "sections": [
+    {
+     "items": [
+      {
+       "title": "鸣潮帮助",
+       "command": "#ww帮助 / #wwhelp",
+       "description": "查看鸣潮插件的指令清单。"
+      },
+      {
+       "title": "登录与查询",
+       "command": "#ww登录 / #ww刷新面板 / #ww体力",
+       "description": "登录与普通查询继续交给 XutheringWavesUID。"
+      },
+      {
+       "title": "当前群排行",
+       "command": "#ww今汐评分排行 / #ww今汐声骸排行 / #ww练度排行",
+       "description": "由独立鸣潮上游解释命令并生成排行。"
+      },
+      {
+       "title": "机器人总排行",
+       "command": "#ww今汐评分总排行 / #ww今汐声骸总排行 / #ww练度总排行",
+       "description": "查看鸣潮插件的跨群排行，收录范围以插件为准。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "more_games",
+   "label": "方舟·星铁·原神",
+   "title": "明日方舟、星穹铁道与原神",
+   "description": "每款游戏可以单独开关。请在私聊中完成账号绑定，不要向群里发送凭据或验证码。",
+   "item_count": 5,
+   "sections": [
+    {
+     "items": [
+      {
+       "title": "明日方舟",
+       "command": "#ark帮助 / #mrfz帮助",
+       "description": "此功能暂未开放，请等待群内通知。",
+       "available": false
+      },
+      {
+       "title": "方舟账号与登录",
+       "command": "ark帮助 账号 / ark登录 / ark扫码登录",
+       "description": "此功能暂未开放，请等待群内通知。",
+       "available": false
+      },
+      {
+       "title": "星穹铁道",
+       "command": "#sr帮助",
+       "description": "需启用星铁插件和本群开关，实际可用命令以插件回复为准。"
+      },
+      {
+       "title": "原神",
+       "command": "#gs帮助",
+       "description": "需启用原神插件和本群开关，实际可用命令以插件回复为准。"
+      },
+      {
+       "title": "独立开关",
+       "command": "#群设置 明日方舟 开|关 / #群设置 星穹铁道 开|关 / #群设置 原神 开|关",
+       "description": "仅本群管理员或超级管理员可修改，只影响对应游戏。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "live",
+   "label": "直播日程",
+   "title": "枝江直播与日程",
+   "description": "群里发送指令可获取日程图卡，也可以打开直播日历选择日期。",
+   "item_count": 2,
+   "sections": [
+    {
+     "items": [
+      {
+       "title": "直播日程",
+       "command": "#枝江直播 / #直播日程 / #本周直播",
+       "description": "查看本周直播日程。"
+      },
+      {
+       "title": "每日直播",
+       "command": "#今日直播 / #明日直播",
+       "description": "查看今天或明天的 A-SOUL 直播日程。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "fate",
+   "label": "今日缘分",
+   "title": "今日缘分与关系档案",
+   "description": "领取关系后由后台自动演算三幕故事，个人与群档案负责回看变化。",
+   "item_count": 2,
+   "sections": [
+    {
+     "items": [
+      {
+       "title": "今日缘分",
+       "command": "#今日老婆 / #今日缘分 / #强取 @群友",
+       "description": "随机或定向领取今日关系，后续互动由后台自动演算。"
+      },
+      {
+       "title": "缘分档案",
+       "command": "#我的缘分 / #群缘分 / #群缘分 历史 / #离婚",
+       "description": "查看当前关系、永久个人留档、群内往日摘要，或结束今日关系。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "games",
+   "label": "群小游戏",
+   "title": "群小游戏与榜单",
+   "description": "先发 #游戏列表 查看玩法。成语炸弹和定时炸弹共用炸弹榜。",
+   "item_count": 8,
+   "sections": [
+    {
+     "items": [
+      {
+       "title": "小游戏菜单",
+       "command": "#游戏列表 / #小游戏列表",
+       "description": "查看小游戏玩法和入口。"
+      },
+      {
+       "title": "俄罗斯转盘",
+       "command": "#装填 / #开枪",
+       "description": "发起或进行俄罗斯转盘。"
+      },
+      {
+       "title": "定时炸弹",
+       "command": "#装弹 / #丢给 @成员",
+       "description": "发起或传递定时炸弹。"
+      },
+      {
+       "title": "成语炸弹",
+       "command": "#装弹成语 [专业/娱乐] [60-600]\n四字词 #丢给 @成员",
+       "description": "发起或传递成语接龙炸弹。"
+      },
+      {
+       "title": "幸运骰局",
+       "command": "#骰子",
+       "description": "发起一局幸运骰局。"
+      },
+      {
+       "title": "猜数字",
+       "command": "#猜数 / #猜 <0-999>",
+       "description": "发起猜数字或提交猜测。"
+      }
+     ]
+    },
+    {
+     "items": [
+      {
+       "title": "群游戏榜单",
+       "command": "#转盘榜 / #炸弹榜 / #骰子榜 / #猜数榜",
+       "description": "查看当前群游戏榜单。"
+      },
+      {
+       "title": "域游戏榜单",
+       "command": "#转盘总榜 / #炸弹总榜 / #骰子总榜 / #猜数总榜",
+       "description": "独群仍只统计本群；集群统计当前集群。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "stats",
+   "label": "发言统计",
+   "title": "群发言统计",
+   "description": "普通排行只查询当前群；加入集群的群还可以查看当前集群排行。",
+   "item_count": 4,
+   "sections": [
+    {
+     "items": [
+      {
+       "title": "当前群发言排行",
+       "command": "#发言排行 / #发言榜 / #统计 [日/周/月/总]",
+       "description": "查看当前群的发言排行。"
+      },
+      {
+       "title": "当前集群发言排行",
+       "command": "#集群发言排行 / #<集群名>发言排行 [日/周/月/总]",
+       "description": "仅集群成员群可查看；集群名入口等同于当前集群排行。"
+      },
+      {
+       "title": "发言档案",
+       "command": "#发言记录 / #发言搜索 关键词 / #发言画像",
+       "description": "默认查看自己，查看指定成员时在命令后加 QQ 号或真实 @ 成员。记录与搜索限当前群。"
+      },
+      {
+       "title": "群聊搜索",
+       "command": "#群聊搜索 关键词 [页码]",
+       "description": "仅查当前群已存档且未过滤的发言。页码可省略。"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "group-admin",
+   "label": "本群设置",
+   "title": "群管理员的本群设置",
+   "description": "群主和 QQ 群管理员只维护当前群：功能开关、群代称和本群过滤，不涉及全局系统设置。",
+   "item_count": 6,
+   "sections": [
+    {
+     "items": [
+      {
+       "title": "本群功能状态",
+       "command": "#群设置 / #本群设置",
+       "description": "普通群友可查看当前已开放功能；群管理员会看到可维护的本群开关。"
+      },
+      {
+       "title": "本群功能开关",
+       "command": "#群设置 <功能> 开|关\n#开关小游戏 / #开关今日老婆 / #开关准时报点\n#开关被呼叫会话 / #开关B站推送 / #开关被动互动\n#开关NTE / #开关鸣潮",
+       "description": "这些开关只影响当前群，不改变其他群，也不改变集群统计成员关系。"
+      },
+      {
+       "title": "本群代称与过滤",
+       "command": "#群设置 代称 <名称>\n#群设置 过滤 列表\n#群设置 过滤 添加 QQ号\n#群设置 过滤 移除 QQ号",
+       "description": "群代称用于当前群展示；本群过滤名单只作用于当前群。"
+      }
+     ]
+    },
+    {
+     "items": [
+      {
+       "title": "准时报点",
+       "command": "#群设置 准时报点 开|关",
+       "description": "群管理员可决定当前群是否接收准时报点；具体全局运行时段不在公开帮助中展开。"
+      },
+      {
+       "title": "被动互动",
+       "command": "#群设置 被动互动 开|关",
+       "description": "群管理员可决定当前群是否开启表情、复读等被动互动；具体概率参数不在公开帮助中展开。"
+      },
+      {
+       "title": "B站推送",
+       "command": "#群设置 B站推送 开|关",
+       "description": "群管理员可决定当前群是否接收已配置的 B 站相关推送。"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

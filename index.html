@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#fffbf5">
+ <meta name="referrer" content="no-referrer">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://tangtang.secmon.cn; base-uri 'none'; form-action 'none'; object-src 'none'">
+ <title>首页 · 娅娅 QQ 群助手</title>
+ <meta name="description" content="娅娅的枝江直播日历与 QQ 群指令手册。查 A-SOUL 直播时间，复制群聊指令。">
+ <link rel="icon" type="image/png" href="./yaya.png">
+ <link rel="stylesheet" href="./style.css">
+ <script defer src="./app.js"></script>
+</head>
+<body data-page="home">
+ <a class="skip" href="#main">跳到正文</a>
+ <header class="wrap"><a class="brand" href="./" aria-label="娅娅首页"><img class="logo" src="./yaya.png" alt="" width="48" height="48">娅娅</a>
+  <nav class="nav" aria-label="主导航"><a href="./" aria-current="page">首页</a><a href="./calendar/" >直播日历</a><a href="./help/" >使用帮助</a></nav>
+  <button type="button" data-copy="#帮助" class="copy-main"><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg>复制 #帮助</button>
+ </header>
+ <main id="main" class="wrap"><section class="hero">
+ <div class="hero-text">
+  <p class="eyebrow"><span class="dot"></span> QQ 群里的小助手</p>
+  <h1>嗨，我是<span>娅娅</span>！<svg class="icon star" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M12 0C10 9 9 10 0 12c9 2 10 3 12 12 2-9 3-10 12-12C15 10 14 9 12 0Z"/></svg></h1>
+  <p class="intro">想知道今天谁开播，或是找个小游戏？<br>在群里叫我「娅娅」，也可以直接 @ 我。</p>
+  <div class="actions"><a class="button primary" href="calendar/"><svg class="icon calendar" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4m8-4v4M8 14h2m4 0h2m-8 3h2"/></svg>看直播日历</a><a class="button" href="help/"><svg class="icon book" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7C9 4 6 4 2 5v14c4-1 7-1 10 2 3-3 6-3 10-2V5c-4-1-7-1-10 2v14"/></svg>查群指令</a></div>
+ </div>
+ <div class="poster" aria-hidden="true">
+  <div class="ring"></div><div class="portrait"><img alt="" width="512" height="512" src="yaya.png"></div>
+  <span class="sticker">今天也要开心！</span><svg class="icon star" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M12 0C10 9 9 10 0 12c9 2 10 3 12 12 2-9 3-10 12-12C15 10 14 9 12 0Z"/></svg><svg class="icon star" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path stroke="none" fill="currentColor" d="M12 0C10 9 9 10 0 12c9 2 10 3 12 12 2-9 3-10 12-12C15 10 14 9 12 0Z"/></svg><span class="doodle">♡</span>
+ </div>
+</section>
+<div class="overview">
+ <section class="panel live-panel">
+  <div class="section-head"><h2><span class="badge pink"><svg class="icon play" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="6" width="20" height="15" rx="4"/><path d="m8 2 4 4 4-4m-6 9v-4l6 4-6 3z"/></svg></span>今日直播</h2><a href="calendar/?view=week">本周日程 <svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div>
+  <div class="live-meta" id="meta">北京时间</div>
+  <div id="events" aria-live="polite"><p class="waiting">正在读取枝江日历…</p></div>
+ </section>
+ <section class="panel quick">
+  <div class="section-head"><h2><span class="badge yellow"><svg class="icon book" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7C9 4 6 4 2 5v14c4-1 7-1 10 2 3-3 6-3 10-2V5c-4-1-7-1-10 2v14"/></svg></span>常用指令</h2><a href="help/">全部指令 <svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></div>
+  <p class="muted">点一下复制，回到 QQ 群发送。</p>
+  <div class="shortcuts"><button type="button" class="shortcut" data-copy="#今日直播"><strong>#今日直播</strong><span>今天的安排</span><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg></button><button type="button" class="shortcut" data-copy="#本周直播"><strong>#本周直播</strong><span>本周剩余日程</span><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg></button><button type="button" class="shortcut" data-copy="#游戏列表"><strong>#游戏列表</strong><span>五种群小游戏</span><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg></button><button type="button" class="shortcut" data-copy="#帮助文字"><strong>#帮助文字</strong><span>文字版说明</span><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg></button></div>
+ </section>
+</div>
+ <noscript>打开 JavaScript 可查看实时日历和搜索帮助。也可以在群内发送 #帮助 或 #今日直播。</noscript>
+ </main>
+ <footer class="wrap"><a href="./" class="brand"><img class="logo" src="./yaya.png" alt="" width="48" height="48">娅娅</a><span>达妮娅 · 《鸣潮》非官方同人群助手</span><a href="./help/?category=start">使用说明 <svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></footer>
+ <div id="toast" role="status"></div>
+</body>
+</html>

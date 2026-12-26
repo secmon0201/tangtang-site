@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <meta name="theme-color" content="#fffbf5">
+ <meta name="referrer" content="no-referrer">
+ <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'self' https://tangtang.secmon.cn; base-uri 'none'; form-action 'none'; object-src 'none'">
+ <title>使用帮助 · 娅娅 QQ 群助手</title>
+ <meta name="description" content="娅娅的枝江直播日历与 QQ 群指令手册。查 A-SOUL 直播时间，复制群聊指令。">
+ <link rel="icon" type="image/png" href="../yaya.png">
+ <link rel="stylesheet" href="../style.css">
+ <script defer src="../app.js"></script>
+</head>
+<body data-page="help">
+ <a class="skip" href="#main">跳到正文</a>
+ <header class="wrap"><a class="brand" href="../" aria-label="娅娅首页"><img class="logo" src="../yaya.png" alt="" width="48" height="48">娅娅</a>
+  <nav class="nav" aria-label="主导航"><a href="../" >首页</a><a href="../calendar/" >直播日历</a><a href="../help/" aria-current="page">使用帮助</a></nav>
+  <button type="button" data-copy="#帮助" class="copy-main"><svg class="icon copy" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="8" y="8" width="12" height="13" rx="2.5"/><path d="M15 5V4a1 1 0 0 0-1-1H5a2 2 0 0 0-2 2v10a1 1 0 0 0 1 1h1"/></svg>复制 #帮助</button>
+ </header>
+ <main id="main" class="wrap"><section class="page-intro"><div><div class="eyebrow"><svg class="icon book" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 7C9 4 6 4 2 5v14c4-1 7-1 10 2 3-3 6-3 10-2V5c-4-1-7-1-10 2v14"/></svg> QQ 群助手</div><h1>指令手册</h1><p>点指令复制。需要 @ 时，请在 QQ 里选中对方。</p></div></section>
+<div class="search"><svg class="icon magnifier" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="10" cy="10" r="6.5"/><path d="m15 15 6 6"/></svg><input type="search" id="search" placeholder="搜索指令、玩法或关键词" aria-label="搜索指令、玩法或关键词" autocomplete="off"><kbd>/</kbd></div>
+<div class="guide">
+ <nav id="categories" aria-label="指令分类"></nav>
+ <section class="manual" id="manual" aria-live="polite"><p class="waiting">正在打开指令手册…</p></section>
+</div>
+<p class="info" id="help-source">功能是否开启以群内设置为准。发送 <button class="inline" data-copy="#群设置">#群设置</button> 查看本群状态。</p>
+ <noscript>打开 JavaScript 可查看实时日历和搜索帮助。也可以在群内发送 #帮助 或 #今日直播。</noscript>
+ </main>
+ <footer class="wrap"><a href="../" class="brand"><img class="logo" src="../yaya.png" alt="" width="48" height="48">娅娅</a><span>达妮娅 · 《鸣潮》非官方同人群助手</span><a href="../help/?category=start">使用说明 <svg class="icon arrow" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h15m-6-6 6 6-6 6"/></svg></a></footer>
+ <div id="toast" role="status"></div>
+</body>
+</html>
