@@ -87,7 +87,7 @@ footer{border-top:1px solid var(--line);padding:24px 0 34px;margin-top:45px;gap:
 footer .brand{font-size:18px;color:var(--ink);gap:4px}
 footer .logo{width:34px;height:34px}
 footer span{margin-right:auto}
-#toast{position:fixed;bottom:28px;max-width:92vw;z-index:5;left:50%;transform:translate(-50%,16px);border-radius:16px;background:var(--ink);color:white;font-size:14px;padding:11px 19px;opacity:0;pointer-events:none;transition:.18s;min-width:max-content}
+#toast{position:fixed;bottom:28px;max-width:92vw;z-index:5;left:50%;transform:translate(-50%,16px);border-radius:16px;background:var(--ink);color:white;font-size:14px;padding:11px 19px;opacity:0;pointer-events:none;transition:.18s;width:max-content;text-align:center}
 #toast.show{transform:translate(-50%,0);opacity:1}
 .page-intro{padding:34px 0 30px;gap:22px}
 .page-intro h1{margin:7px 0 10px}
@@ -130,6 +130,7 @@ footer span{margin-right:auto}
 .commands{display:flex;flex:1;flex-wrap:wrap;gap:8px;justify-content:flex-end}
 .cmd{border:1px solid #f4c8d3;color:#943052;font-size:14px;background:#fff7f9;border-radius:10px;gap:10px;padding:6px 11px;max-width:100%;overflow-wrap:anywhere;text-align:left;white-space:pre-wrap;font-weight:600}
 .cmd svg{width:15px;height:15px}
+.cmd-type{flex:none;font-size:12px;background:#fce1eb;color:#843553;border-radius:5px;padding:1px 5px}
 .cmd-hint{align-self:center}
 @media(max-width:940px){
  .overview{grid-template-columns:1.25fr 1fr;gap:15px}

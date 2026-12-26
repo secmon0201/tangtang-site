@@ -37,9 +37,12 @@ document.addEventListener('click', async event => {
   const button = event.target.closest('[data-copy]');
   if (!button) return;
   const command = button.dataset.copy;
+  const copiedNotice = button.classList.contains('template')
+    ? (command.includes('@') ? '已复制模板，请在 QQ 里选择 @ 对象' : '已复制模板，请按需填写参数后再发送')
+    : '已复制，回到 QQ 群发送吧';
   try {
     await navigator.clipboard.writeText(command);
-    toast('已复制，回到 QQ 群发送吧');
+    toast(copiedNotice);
   } catch {
     const field = element('textarea');
     field.value = command;
@@ -51,8 +54,8 @@ document.addEventListener('click', async event => {
     try { copied = document.execCommand('copy'); } catch { /* use the select dialog below */ }
     field.remove();
     button.focus({preventScroll:true});
-    if (copied) toast('已复制，回到 QQ 群发送吧');
-    else window.prompt('请长按或选中指令复制', command);
+    if (copied) toast(copiedNotice);
+    else window.prompt(button.classList.contains('template') ? '复制模板后请先填好参数' : '请长按或选中指令复制', command);
   }
 });
 
@@ -189,7 +192,12 @@ function commandNode(command) {
   const node = element('button','cmd',command);
   node.type = 'button';
   node.dataset.copy = command;
-  node.setAttribute('aria-label','复制 ' + command);
+  const template = /\[|<|@|关键词|QQ号|开\|关|四字词/.test(command);
+  if (template) {
+    node.classList.add('template');
+    node.append(element('span','cmd-type','模板'));
+  }
+  node.setAttribute('aria-label',(template ? '复制模板 ' : '复制 ') + command);
   node.append(icon());
   return node;
 }
