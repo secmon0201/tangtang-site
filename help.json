@@ -123,25 +123,25 @@
      "items": [
       {
        "title": "明日方舟",
-       "command": "#ark帮助 / #mrfz帮助",
-       "description": "此功能暂未开放，请等待群内通知。",
+       "command": "暂未开放",
+       "description": "开放时间请留意群内通知。",
        "available": false
       },
       {
        "title": "方舟账号与登录",
-       "command": "ark帮助 账号 / ark登录 / ark扫码登录",
-       "description": "此功能暂未开放，请等待群内通知。",
+       "command": "暂未开放",
+       "description": "开放时间请留意群内通知。",
        "available": false
       },
       {
        "title": "星穹铁道",
        "command": "#sr帮助",
-       "description": "需启用星铁插件和本群开关，实际可用命令以插件回复为准。"
+       "description": "部分功能暂不可用，请以群内实际回复为准。"
       },
       {
        "title": "原神",
        "command": "#gs帮助",
-       "description": "需启用原神插件和本群开关，实际可用命令以插件回复为准。"
+       "description": "部分功能暂不可用，请以群内实际回复为准。"
       },
       {
        "title": "独立开关",
